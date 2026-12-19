@@ -1,0 +1,43 @@
+<div th:fragment="StudyingCurrentlySection" class="form-section" id="studyingSection">
+    
+    <div class="section-title">
+        <div class="section-icon"><i class="fa-solid fa-book"></i></div>
+        Are you currently studying?
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Select an option *</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{StudyingCurrently}" value="Si" onchange="enableHTMLSections('StudyingCurrentlySection',this)">Yes
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{StudyingCurrently}" value="No" onchange="enableHTMLSections('StudyingCurrentlySection',this)">No
+            </label>
+        </div>
+    </div>
+
+    <div id="yesStudyingCurrentlySection" class="hide nested-section">
+        <div class="form-group">
+            <label class="form-label" for="WhatStudyingCurrently">What are you currently studying?</label>
+            <input class="input" type="text" th:field="*{WhatStudyingCurrently}" minlength="10" maxlength="50">
+        </div>
+        <div class="form-group">
+            <label class="form-label">What is the format of your current studies?</label>
+            <div class="radio-group">
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{Studymodality}" value="Presencial" onchange="enableHTMLSections('inPersonStudymodalitySection',{ value: 'Si' })">In person
+                </label>
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{Studymodality}" value="Virtual" onchange="enableHTMLSections('inPersonStudymodalitySection',{ value: 'No' })">Online
+                </label>
+            </div>
+        </div>
+
+        <div id="yesinPersonStudymodalitySection" class="hide nested-section">
+            <label class="form-label" for="In-PersonClassSchedule">What is your in-person class schedule?</label>
+            <input class="input" type="text" th:field="*{InPersonClassSchedule}" minlength="1" maxlength="300">
+        </div>
+        <div id="noinPersonStudymodalitySection" class="hide"></div>
+    </div>
+</div>

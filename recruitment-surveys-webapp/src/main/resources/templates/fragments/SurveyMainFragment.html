@@ -1,0 +1,122 @@
+<div th:fragment="formLogisticsAssistant" class="fragment fragment-main form-logistica">
+    <div th:insert="~{fragments/WelcomeFragment :: WelcomeSection}"></div>
+    <form th:action="@{/save(id=${id}, idSurvey=${idSurvey})}" th:object="${SurveyModel}" method="post" class="survey-form">
+        <input type="hidden" name="roleName" th:value="${roleName}">
+        
+        <div class="form-section" id="currentJob">
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: TittleCurrentJobSection}"></div>
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkingCurrentlyQuestionsSection}"></div>
+            <div id="yesWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: CurrentJobCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: MainResponsibilitiesCurrentJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: TimeWorkingCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkShiftsCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityWorkRotatingShiftsSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ReasonJobChangeSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: CurrentSalarySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityStartWorkSection}"></div>
+            </div>
+            <div id="noWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: LastPositionPreviousCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: LastPositionPreviousCompanyFunctionsSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkShiftsPreviousCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: TimeWorkingPreviousCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityWorkRotatingShiftsSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: SalaryLastCompanySection}"></div>
+            </div>
+        </div>
+        <div th:insert="~{fragments/StuyingQuestionsFragment :: HighestStudiesSection}"></div>
+        <div th:insert="~{fragments/StudyingFragment :: StudyingCurrentlySection}"></div>
+        <div th:insert="~{fragments/ChildrenFragment :: ChildrenSection}"></div>
+        <div th:insert="~{fragments/EndowmentFragment :: EndowmentSection}"></div>
+        <div th:insert="~{fragments/RelationCompanyFragment :: RelationCompanySection}"></div>
+        <div th:insert="~{fragments/TermsAndConditionsFragment :: TermAndConditionsSection}"></div>
+    </form>
+</div>
+
+<div th:fragment="formSalesExecutiveRol" class="fragment fragment-main form-ventas">
+    <div th:insert="~{fragments/WelcomeFragment :: WelcomeSection}"></div>
+    <form th:action="@{/save(id=${id}, idSurvey=${idSurvey})}" th:object="${SurveyModel}" method="post" class="survey-form">
+        <input type="hidden" name="roleName" th:value="${roleName}">
+        
+        <div class="form-section" id="currentJob">
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: TittleCurrentJobSection}"></div>
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkingCurrentlyQuestionsSection}"></div>
+            <div id="yesWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: CurrentJobCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ChannelSalesExperienceSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ClientsYouVisitDailyCurrentJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkedConsumerSalesSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityTravelSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: VehicleWithDocumentationSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: SalaryAspirationSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ReasonJobChangeSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityStartWorkSection}"></div>
+            </div>
+            <div id="noWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: LastJobFunctionsSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ChannelSalesExperienceSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ClientsYouVisitDailyLastJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkedConsumerSalesSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityTravelSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: SalaryLastCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: VehicleWithDocumentationSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityStartWorkSection}"></div>
+            </div>
+        </div>
+        <div th:insert="~{fragments/StuyingQuestionsFragment :: HighestStudiesSection}"></div>
+        <div th:insert="~{fragments/StudyingFragment :: StudyingCurrentlySection}"></div>
+        <div th:insert="~{fragments/ChildrenFragment :: ChildrenSection}"></div>
+        <div th:insert="~{fragments/EndowmentFragment :: EndowmentSection}"></div>
+        <div th:insert="~{fragments/RelationCompanyFragment :: RelationCompanySection}"></div>
+        <div th:insert="~{fragments/TermsAndConditionsFragment :: TermAndConditionsSection}"></div>
+    </form>
+</div>
+
+<div th:fragment="formProductionOperator" class="fragment fragment-main form-produccion">
+    <div th:insert="~{fragments/WelcomeFragment :: WelcomeSection}"></div>
+    <form th:action="@{/save(id=${id}, idSurvey=${idSurvey})}" th:object="${SurveyModel}" method="post" class="survey-form">
+        <input type="hidden" name="roleName" th:value="${roleName}">
+        
+        <div class="form-section" id="currentJob">
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: TittleCurrentJobSection}"></div>
+            <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkingCurrentlyQuestionsSection}"></div>
+            <div id="yesWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: CurrentJobCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: MainResponsibilitiesCurrentJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: TimeWorkingCurrentCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: MachineOperatorCurrentJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: MachineOperatorFunctionsCurrentJobSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkedCompaniesAndMainRolesSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: ReasonJobChangeSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: CurrentSalarySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityStartWorkSection}"></div>
+            </div>
+            <div id="noWorkingCurrentlySection" class="hide nested-section">
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: LastPositionCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: LastActivitiesSection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: WorkShiftsPreviousCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: SalaryLastCompanySection}"></div>
+                <div th:insert="~{fragments/WorkingQuestionsFragment :: AvailabilityWorkRotatingShiftsSection}"></div>
+            </div>
+        </div>
+        <div th:insert="~{fragments/StuyingQuestionsFragment :: HighestStudiesSection}"></div>
+        <div th:insert="~{fragments/StudyingFragment :: StudyingCurrentlySection}"></div>
+        <div th:insert="~{fragments/ChildrenFragment :: ChildrenSection}"></div>
+        <div th:insert="~{fragments/EndowmentFragment :: EndowmentSection}"></div>
+        <div th:insert="~{fragments/RelationCompanyFragment :: RelationCompanySection}"></div>
+        <div th:insert="~{fragments/TermsAndConditionsFragment :: TermAndConditionsSection}"></div>
+    </form>
+</div>
+
+<div th:fragment="ErrorSection" class="form-section" id="ErrorSection">
+
+    <div class="welcome-banner" style="text-align:center; margin-bottom:20px;">
+        <img th:src="@{${imagenUrl}}" alt="Bienvenido a Contoso" style="max-width:280px;">
+    </div>
+
+    <div style="text-align:center;">
+        <h2 style="color:var(--slate-800); font-size:1.6rem; margin-bottom:10px;" th:text="${messageError}">
+        </h2>
+    </div>
+</div>

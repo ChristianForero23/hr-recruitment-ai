@@ -1,0 +1,29 @@
+<div th:fragment="RelationCompanySection" class="form-section" id="RelationCompanySection">
+    <div class="section-title">
+        <div class="section-icon"><i class="fa-solid fa-book"></i></div>
+        Relationship with Contoso/Contoso
+    </div>
+    <div class="form-group">
+        <label class="form-label">Do you have relatives working at Contoso/Contoso? *</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HasRelativesWorkingAtContoso}" value="Si">Yes
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HasRelativesWorkingAtContoso}" value="No">No
+            </label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Have you previously worked at Contoso/Contoso? *</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HasWorkedAtContoso}" value="Si">Yes
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HasWorkedAtContoso}" value="No">No
+            </label>
+        </div>
+    </div>
+</div>

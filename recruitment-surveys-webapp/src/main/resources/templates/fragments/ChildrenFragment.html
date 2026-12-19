@@ -1,0 +1,46 @@
+<div th:fragment="ChildrenSection" class="form-section" id="ChildrenSection">
+
+    <div class="section-title">
+        <div class="section-icon"><i class="fa-solid fa-book"></i></div>
+        Family
+    </div>
+
+    <div class="form-group">
+        <label class="form-label">Do you have children? *</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HaveChildren}" value="Si" onchange="enableHTMLSections('ChildrenSection',this)">Yes
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{HaveChildren}" value="No" onchange="enableHTMLSections('ChildrenSection',this)">No
+            </label>
+        </div>
+    </div>
+
+    <div id="yesChildrenSection" class="hide nested-section">
+        <div class="form-group">
+            <label class="form-label">How old is your youngest child? (in completed years)</label>
+            <p class="helper" style="max-width:620px" th:text="#{info.child}">
+                Note: if you have more than one child of the same age (for example, twins), enter the age only once.
+            </p>
+            <br>
+            <div class="radio-group">
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{AgeChildren}" value="Entre 0 y 2 años" onchange="enableHTMLSections('yesChildrenSection',{ value: 'Entre 0 y 2 años' })">0 to 2 years
+                </label>
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{AgeChildren}" value="Entre 3 y 5 años" onchange="enableHTMLSections('yesChildrenSection',{ value: 'Entre 3 y 5 años' })">3 to 5 years
+                </label>
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{AgeChildren}" value="Entre 6 y 10 años" onchange="enableHTMLSections('yesChildrenSection',{ value: 'Entre 6 y 10 años' })">6 to 10 years
+                </label>
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{AgeChildren}" value="Entre 11 años y 18 años" onchange="enableHTMLSections('yesChildrenSection',{ value: 'Entre 11 años y 18 años' })">11 to 18 years
+                </label>
+                <label class="radio-opt">
+                    <input type="radio" th:field="*{AgeChildren}" value="Mayor de 18 años" onchange="enableHTMLSections('yesChildrenSection',{ value: 'Mayor de 18 años' })">Over 18 years
+                </label>
+            </div>
+        </div>
+    </div>
+</div>

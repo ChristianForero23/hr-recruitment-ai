@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Form - Contoso</title>
+    <link rel="stylesheet" th:href="@{/css/base.css}">
+    <link rel="stylesheet" th:href="@{/css/contoso.css}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script th:src="@{/js/script.js}"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="">
+          <img class="brand-img" src="img/logo-contoso.png" alt="contoso-logo">
+        </div>
+        <div>
+          <div style="font-size:1.05rem; line-height:1;">CONTOSO</div>
+          <div  style="font-size:.8rem; color: var(--slate-600);">Job application</div>
+        </div>
+      </div>
+      <div th:if="${!answered}" class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div th:if="${!answered}" class="progress-text" id="progressText">0%</div>
+    </div>
+  </header>
+
+ <main class="container">
+    <div th:replace="~{fragments/SurveyMainFragment :: ${fragment}}"></div>
+ </main>
+
+</body>
+</html>
+

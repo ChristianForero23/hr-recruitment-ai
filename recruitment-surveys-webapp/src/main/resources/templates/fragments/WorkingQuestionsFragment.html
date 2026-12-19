@@ -1,0 +1,196 @@
+<!-- General information -->
+<div th:fragment="TittleCurrentJobSection" class="section-title">
+    <div class="section-icon"><i class="fa-solid fa-building"></i></div>
+    Current employment status
+</div>
+
+<div th:fragment="WorkingCurrentlyQuestionsSection" class="section-title">
+    <label class="form-label">Are you currently employed? *</label>
+    <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{WorkingCurrently}" required value="Si" onchange="enableHTMLSections('WorkingCurrentlySection', this)">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{WorkingCurrently}" value="No" onchange="enableHTMLSections('WorkingCurrentlySection', this)">No
+        </label>
+    </div>
+</div>
+
+<!-- Questions About Current Job or Current Company -->
+<div th:fragment="CurrentJobCurrentCompanySection" class="form-group">
+    <label class="form-label" for="CurrentJobCurrentCompany">What is your current position and which company do you work for?</label>
+    <input type="text" th:field="*{CurrentJobCurrentCompany}" class="input"  maxlength="300">
+</div>
+
+<div th:fragment="MainResponsibilitiesCurrentJobSection" class="form-group">
+    <label class="form-label" for="MainResponsibilitiesCurrentJob">What are your main responsibilities in your current position?</label>
+    <input type="text" th:field="*{MainResponsibilitiesCurrentJob}" class="input"  maxlength="500">
+</div>
+
+<div th:fragment="TimeWorkingCurrentCompanySection" class="form-group">
+    <label class="form-label" for="TimeWorkingCurrentCompany">How long have you been working at that company?</label>
+    <input type="text" th:field="*{TimeWorkingCurrentCompany}" class="input">
+</div>
+
+<div th:fragment="WorkShiftsCurrentCompanySection" class="form-group">
+    <label class="form-label" for="WorkShiftsCurrentCompany">What work shifts do you currently work at your workplace?</label>
+    <input type="text" th:field="*{WorkShiftsCurrentCompany}" class="input">
+</div>
+
+<div th:fragment="ReasonJobChangeSection" class="form-group">
+    <label class="form-label" for="ReasonJobChange">Why do you want to change jobs?</label>
+    <input type="text" th:field="*{ReasonJobChange}" class="input"  maxlength="500" >
+</div>
+
+<div th:fragment="CurrentSalarySection" class="form-group">
+    <label class="form-label" for="CurrentSalary">What is your current salary?</label>
+    <input type="number" th:field="*{CurrentSalary}" class="input">
+</div>
+
+<div th:fragment="AvailabilityStartWorkSection" class="form-group">
+    <label class="form-label"  for="AvailabilityStartWork">Are you available to start work immediately?</label>
+     <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityStartWork}" value="Si">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityStartWork}" value="No">No
+        </label>
+    </div>  
+</div>
+
+<div th:fragment="ChannelSalesExperienceSection" class="form-group">
+    <label class="form-label" for="ChannelSalesExperience">Which sales channels do you have experience in?</label>
+    <input type="text" th:field="*{ChannelSalesExperience}" class="input"  maxlength="50">
+</div>
+
+<div th:fragment="ClientsYouVisitDailyCurrentJobSection" class="form-group">
+    <label class="form-label" for="ClientsYouVisitDailyCurrentJob">How many customers do you visit daily in your current job?</label>
+    <input type="text" th:field="*{ClientsYouVisitDailyCurrentJob}" class="input"  maxlength="10">
+</div>
+
+<div th:fragment="MachineOperatorCurrentJobSection" class="form-group">
+    <label class="form-label" for="MachineOperatorCurrentJob">Do you operate machines in your current job? If so, what type of machines?</label>
+    <input type="text" th:field="*{MachineOperatorCurrentJob}" class="input">
+</div>
+
+<div th:fragment="MachineOperatorFunctionsCurrentJobSection" class="form-group">
+    <label class="form-label" for="MachineOperatorFunctionsCurrentJob">What tasks do you perform when operating the machine?</label>
+    <input type="text" th:field="*{MachineOperatorFunctionsCurrentJob}" class="input">
+</div>
+
+<div th:fragment="WorkedCompaniesAndMainRolesSection" class="form-group">
+    <label class="form-label" for="WorkedCompaniesAndMainRoles">What other companies have you worked for, and what were your main duties?</label>
+    <input type="text" th:field="*{WorkedCompaniesAndMainRoles}" class="input"  maxlength="300">
+</div>
+
+<!-- Questions About Previous Job or Previous Company -->
+<div th:fragment="LastPositionPreviousCompanySection" class="form-group">
+    <label class="form-label" for="LastPositionPreviousCompany">What was your last position?</label>
+    <input type="text" th:field="*{LastPositionPreviousCompany}" class="input"  maxlength="20">
+</div>
+
+<div th:fragment="LastPositionPreviousCompanyFunctionsSection" class="form-group">
+    <label class="form-label" for="LastPositionPreviousCompanyFunctions">What duties did you perform in that position?</label>
+    <input type="text" th:field="*{LastPositionPreviousCompanyFunctions}" class="input"  maxlength="300">
+</div>
+
+<div th:fragment="WorkShiftsPreviousCompanySection" class="form-group">
+    <label class="form-label" for="WorkShiftsPreviousCompany">What work shifts did you work in your previous job?</label>
+    <input type="text" th:field="*{WorkShiftsPreviousCompany}" class="input"  maxlength="300" >
+</div>
+
+<div th:fragment="TimeWorkingPreviousCompanySection" class="form-group">
+    <label class="form-label" for="TimeWorkingPreviousCompany">How long did you work in your last job?</label>
+    <input type="text" th:field="*{TimeWorkingPreviousCompany}" class="input"  maxlength="32">
+</div>
+
+<div th:fragment="ChangePositionPreviousCompanySection" class="form-group" >
+    <label class="form-label" for="ChangePositionPreviousCompany">Did you change positions in your last job? If so, which ones?</label>
+    <input type="text" th:field="*{ChangePositionPreviousCompany}" class="input">
+</div>
+
+<div th:fragment="SalaryAspirationSection" class="form-group">
+    <label class="form-label" for="SalaryAspiration">What are your salary expectations?</label>
+    <input type="number" th:field="*{SalaryAspiration}" class="input">
+</div>
+
+<div th:fragment="SalaryLastCompanySection" class="form-group">
+    <label class="form-label" for="SalaryLastCompany">What was your salary in your last job?</label>
+    <input type="number" th:field="*{SalaryLastCompany}" class="input"  maxlength="22">
+</div>
+
+<div th:fragment="WorkedConsumerSalesSection" class="form-group">
+    <label class="form-label" for="WorkedConsumerSales">Have you worked in mass consumer goods sales?</label>
+    <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{WorkedConsumerSales}" value="Si">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{WorkedConsumerSales}" value="No">No
+        </label>
+    </div>    
+</div>
+
+<div th:fragment="AvailabilityTravelSection" class="form-group">
+    <label class="form-label" for="AvailabilityTravel">Are you available to travel?</label>
+    <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityTravel}" value="Si">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityTravel}" value="No">No
+        </label>
+    </div> 
+</div>
+
+<div th:fragment="VehicleWithDocumentationSection" class="form-group">
+    <label class="form-label" for="VehicleWithDocumentation">Do you own a vehicle with up-to-date documents?</label>
+     <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{VehicleWithDocumentation}" value="Si">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{VehicleWithDocumentation}" value="No">No
+        </label>
+    </div> 
+</div>
+
+<div th:fragment="ClientsYouVisitDailyLastJobSection" class="form-group">
+    <label class="form-label" for="ClientsYouVisitDailyLastJob">How many customers did you visit per day in your last job?</label>
+    <input type="text" th:field="*{ClientsYouVisitDailyLastJob}" class="input"  maxlength="10">
+</div>
+
+<div th:fragment="LastPositionCompanySection" class="form-group">
+    <label class="form-label" for="LastPositionCompany">What was your last position, and at which company?</label>
+    <input type="text" th:field="*{LastPositionCompany}" class="input"  maxlength="300" >
+</div>
+
+<div th:fragment="LastActivitiesSection" class="form-group">
+    <label class="form-label" for="LastActivities">What duties did you perform in that job?</label>
+    <input type="text" th:field="*{LastActivities}" class="input"  maxlength="300" >
+</div>
+
+<div th:fragment="BaseSalaryLastJobSection" class="form-group">
+    <label class="form-label" for="BaseSalaryLastJob">What was your salary in that job?</label>
+    <input type="number" th:field="*{BaseSalaryLastJob}" class="input">
+</div>
+
+<div th:fragment="LastJobFunctionsSection" class="form-group">
+    <label class="form-label" for="LastJobFunctions">What was your last position, and what duties did you perform in it?</label>
+    <input type="text" th:field="*{LastJobFunctions}" class="input">
+</div>
+
+
+<!-- General Questions -->
+<div th:fragment="AvailabilityWorkRotatingShiftsSection">
+    <label class="form-label" for="AvailabilityWorkRotatingShifts">Are you available to work rotating shifts?</label>
+    <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityWorkRotatingShifts}" value="Si">Yes
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{AvailabilityWorkRotatingShifts}" value="No">No
+        </label>
+    </div>     
+</div>

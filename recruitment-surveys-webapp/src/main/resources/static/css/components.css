@@ -1,0 +1,48 @@
+/* ==========================
+   components.css 
+   --------------------------
+   - Inputs, selects, radios
+   - Buttons
+   - Cards
+   ========================== */
+
+/* ---- Form ---- */
+input, select, textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background: #003366;
+}
+
+.btn-secondary {
+  background: var(--accent);
+  color: var(--text-light);
+}

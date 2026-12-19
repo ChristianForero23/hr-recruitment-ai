@@ -1,0 +1,100 @@
+<div th:fragment="EndowmentSection" class="form-section" id="ChildrenSection">
+
+    <div class="section-title">
+        <div class="section-icon"><i class="fa-solid fa-book"></i></div>
+        Body measurements
+    </div>
+    <div class="form-group">
+        <label class="form-label">What is your height?</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{Height}" value="Menor de 1.60 cm" onchange="enableHTMLSections('HeightSection',{ value: 'Menor de 1.60 cm' })">Under 1.60 cm
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{Height}" value="Entre 1.60 cm y 1.65 cm" onchange="enableHTMLSections('HeightSection',{ value: 'Entre 1.60 cm y 1.65 cm' })">Between 1.60 cm and 1.65 cm
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{Height}" value="Entre 1.66 cm y 1.75 cm" onchange="enableHTMLSections('HeightSection',{ value: Entre 1.66 cm y 1.75 cm' })">Between 1.66 cm and 1.75 cm
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{Height}" value="Mas de 1.75 cm" onchange="enableHTMLSections('HeightSection',{ value: 'Mas de 1.75 cm' })">Over 1.75 cm
+            </label>
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="form-label">What is your shirt size?</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="XS" onchange="enableHTMLSections('WeightSection',{ value: 'XS' })">XS
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="S" onchange="enableHTMLSections('WeightSection',{ value: 'S' })">S
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="M" onchange="enableHTMLSections('WeightSection',{ value: 'M' })">M
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="L" onchange="enableHTMLSections('WeightSection',{ value: 'L' })">L
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="XL" onchange="enableHTMLSections('WeightSection',{ value: 'XL' })">XL
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{ShirtSize}" value="XXL" onchange="enableHTMLSections('WeightSection',{ value: 'XXL' })">XXL
+            </label>
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="form-label">What is your trouser size?</label>
+        <div class="radio-group">
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="6" onchange="enableHTMLSections('WeightSection',{ value: '6' })">6
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="8" onchange="enableHTMLSections('WeightSection',{ value: '8' })">8
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="10" onchange="enableHTMLSections('WeightSection',{ value: '10' })">10
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="12" onchange="enableHTMLSections('WeightSection',{ value: '12' })">12
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="14" onchange="enableHTMLSections('WeightSection',{ value: '14' })">14
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="16" onchange="enableHTMLSections('WeightSection',{ value: '16' })">16
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="18" onchange="enableHTMLSections('WeightSection',{ value: '18' })">18
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="28" onchange="enableHTMLSections('WeightSection',{ value: '28' })">28
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="30" onchange="enableHTMLSections('WeightSection',{ value: '30' })">30
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="32" onchange="enableHTMLSections('WeightSection',{ value: '32' })">32
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="34" onchange="enableHTMLSections('WeightSection',{ value: '34' })">34
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="36" onchange="enableHTMLSections('WeightSection',{ value: '36' })">36
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="38" onchange="enableHTMLSections('WeightSection',{ value: '38' })">38
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="40" onchange="enableHTMLSections('WeightSection',{ value: '40' })">40
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="42" onchange="enableHTMLSections('WeightSection',{ value: '42' })">42
+            </label>
+            <label class="radio-opt">
+                <input type="radio" th:field="*{SizePants}" value="44" onchange="enableHTMLSections('WeightSection',{ value: '44' })">44
+            </label>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,23 @@
+<div th:fragment="WelcomeSection" class="form-section" id="welcomeSection">
+  
+  <div class="welcome-banner" style="text-align:center; margin-bottom:20px;">
+    <img src="/img/welcome.jpg" alt="Welcome to Contoso" style="max-width:280px;">
+  </div>
+
+  <div style="text-align:center;">
+    <h2 style="color:var(--slate-800); font-size:1.6rem; margin-bottom:10px;" th:text="#{welcome.title}">
+      Welcome to your application!
+    </h2>
+    <p style="font-size:1rem; color:var(--slate-600); max-width:600px; margin:0 auto;">
+      <span th:text="#{welcome.message}"></span> <strong>Contoso – Contoso</strong>.
+      <span th:text="#{welcome.form.intro}"></span>
+    </p>
+  </div>
+
+  <div style="margin-top:20px; text-align:center;">
+    <p class="form-label" th:text="#{welcome.role.label}">You are applying for the role:</p>
+    <h3 style="color:var(--primary-600); font-weight:600; font-size:1.3rem;">
+      <span th:text="${roleName}">[Selected role]</span>
+    </h3>
+  </div>
+</div>

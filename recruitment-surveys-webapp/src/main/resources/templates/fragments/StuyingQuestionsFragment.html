@@ -1,0 +1,33 @@
+<div th:fragment="HighestStudiesSection" class="form-section">
+  <div class="section-title">
+    <div class="section-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+    Education
+  </div>
+  <div class="form-group">
+    <label class="form-label" for="HighestStudies">What is the highest level of education you have completed?</label>
+    <div class="radio-group">
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Primaria">Primary school
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Bachillerato incompleto">Incomplete high school
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Bachillerato completo">Completed high school
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Tecnico">Technician
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Tecnologo">Technologist
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Profesional">Professional (university degree)
+        </label>
+        <label class="radio-opt">
+            <input type="radio" th:field="*{HighestStudies}" value="Estudiante universitario">University student
+        </label>
+        
+    </div>
+  </div>
+</div>
